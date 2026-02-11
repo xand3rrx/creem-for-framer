@@ -1,0 +1,43 @@
+{
+  "name": "creemf",
+  "version": "1.0.0",
+  "description": "Creem.io payment gateway plugin for Framer - Automatically fetch products and insert checkout buttons",
+  "main": "code.tsx",
+  "scripts": {
+    "dev": "vite",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "keywords": [
+    "framer",
+    "plugin",
+    "creem",
+    "payment",
+    "checkout"
+  ],
+  "author": "xand3rr",
+  "license": "MIT",
+  "dependencies": {
+    "framer-plugin": "^3.10.3",
+    "react": "^18.0.0"
+  },
+  "peerDependencies": {
+    "framer": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.3.7",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vitejs/plugin-basic-ssl": "^2.1.4",
+    "@vitejs/plugin-react": "^5.1.4",
+    "eslint": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^7.3.1",
+    "vite-plugin-framer": "^1.0.7"
+  },
+  "framer": {
+    "id": "creem-framer-plugin",
+    "displayName": "Creem Payment Gateway",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "creemf",
+  "name": "Creem for Framer",
+  "version": "1.0.0",
+  "description": "Automatically fetch Creem products and insert checkout buttons into your Framer site",
+  "author": "xand3rr",
+  "main": "index.html",
+  "modes": [
+    "canvas"
+  ],
+  "icon": "logo.svg"
+}
